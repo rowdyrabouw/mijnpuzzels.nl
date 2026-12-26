@@ -129,7 +129,7 @@
     "brand": "Ravensburger",
     "title": "Peanuts",
     "pieces": 1000,
-    "done": false,
+    "done": true,
     "eid": 175390,
     "ean": 4005556175390
   },
@@ -383,7 +383,7 @@
     "brand": "Ravensburger",
     "title": "Nijntje Challenge",
     "pieces": 1000,
-    "done": false,
+    "done": true,
     "eid": 17475,
     "ean": 4005556174751
   },
@@ -878,7 +878,7 @@
     "brand": "Magnolia",
     "title": "Tree in Autumn",
     "pieces": 1000,
-    "done": false,
+    "done": true,
     "ean": 8699375068771
   },
   {
@@ -919,7 +919,7 @@
     "brand": "Piece of Mind",
     "title": "Kattenpret",
     "pieces": 1000,
-    "done": false,
+    "done": true,
     "ean": 8720938384127
   },
   {
@@ -1184,7 +1184,7 @@
     "brand": "Ravensburger",
     "title": "Nijntje Portretten",
     "pieces": 500,
-    "done": false,
+    "done": true,
     "ean": 4005556171569
   },
   {
